@@ -1,3 +1,6 @@
+# format csv file
+
+```SHELL
 #! /bin/csh -f
 echo "TABLE,ACCESS,TASK"> ../data/out.txt
 set datA = `awk -F':' '{print $2 "," $1}' ../data/access.txt`
@@ -17,3 +20,4 @@ echo "t_datA:"$t_datA
     end
 
 end
+```
